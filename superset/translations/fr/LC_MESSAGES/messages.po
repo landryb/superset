@@ -10116,7 +10116,7 @@ msgid "Pin to the result panel"
 msgstr ""
 
 msgid "Pivot Mode"
-msgstr "Mode tableau croisé
+msgstr "Mode tableau croisé"
 
 msgid "Pivot Table"
 msgstr "Tableau croisé"
